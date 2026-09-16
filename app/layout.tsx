@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import localFont from 'next/font/local';
 import { JetBrains_Mono } from 'next/font/google';
+import Script from 'next/script';
 import CallBar from '@/components/ui/CallBar';
 import './globals.css';
 
@@ -74,6 +75,15 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${clashDisplay.variable} ${satoshi.variable} ${jetbrainsMono.variable}`}>
       <body className="font-body bg-base-light text-ink antialiased">
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-LWF9KPQEC2" strategy="afterInteractive" />
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-LWF9KPQEC2');
+          `}
+        </Script>
         {children}
         <CallBar />
       </body>
