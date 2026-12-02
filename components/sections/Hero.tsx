@@ -35,9 +35,6 @@ export default function Hero() {
       id="home"
       className="relative h-[100svh] min-h-[640px] w-full overflow-hidden bg-base-light"
     >
-      {/* Background grid texture */}
-      <div className="absolute inset-0 bg-grid-fade bg-[size:48px_48px] opacity-60" />
-
       {/* 3D / fallback visual */}
       <div className="absolute inset-0">
         {use3D ? <HeroScene scrollProgress={scrollProgress} /> : <StaticHeroFallback />}

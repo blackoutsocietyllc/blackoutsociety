@@ -32,7 +32,6 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
       <Navbar />
       <main>
         <article className="relative bg-base-light pb-20 pt-40 sm:pb-28 sm:pt-48">
-          <div className="pointer-events-none absolute inset-0 bg-grid-fade bg-[size:48px_48px] opacity-60" />
           <div className="relative mx-auto max-w-3xl px-6 sm:px-10 lg:px-16">
             <a
               href="/blog"

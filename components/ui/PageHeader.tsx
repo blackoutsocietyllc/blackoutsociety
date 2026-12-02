@@ -9,7 +9,6 @@ export default function PageHeader({
 }) {
   return (
     <section className="relative bg-base-light pb-20 pt-40 sm:pb-28 sm:pt-48">
-      <div className="pointer-events-none absolute inset-0 bg-grid-fade bg-[size:48px_48px] opacity-60" />
       <div className="relative mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="mb-4 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.3em] text-ink/50">
           <span className="h-1.5 w-1.5 bg-blood" />

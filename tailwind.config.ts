@@ -30,10 +30,6 @@ const config: Config = {
       clipPath: {
         angled: 'polygon(0 0, 100% 0, 100% 85%, 0 100%)',
       },
-      backgroundImage: {
-        'grid-fade':
-          'linear-gradient(to bottom, rgba(245,245,245,0.05) 1px, transparent 1px), linear-gradient(to right, rgba(245,245,245,0.05) 1px, transparent 1px)',
-      },
       boxShadow: {
         'red-glow': '0 0 40px rgba(225, 6, 0, 0.35)',
         'red-glow-lg': '0 0 80px rgba(225, 6, 0, 0.45)',
